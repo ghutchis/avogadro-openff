@@ -1,0 +1,34 @@
+# Written by copier so that `copier update` can pull in later template
+# improvements. Do not edit by hand; commit it alongside the project.
+_commit: a8924a1
+_src_path: /Users/ghutchis/Devel/plugins/avogadro-energy-template
+author_email: geoff.hutchison@gmail.com
+author_name: Geoff Hutchison
+build_backend: hatchling
+conda_dependencies: python >=3.12,<3.14, openff-toolkit-base >=0.19, openff-interchange-base
+    >=0.5.5, openff-forcefields >=2026.11.0, openff-nagl-base >=0.6.1, openff-nagl-models
+    >=2026.09.0, openmm >=8.2, rdkit
+description: Open Force Field (OpenFF) energy models for Avogadro 2
+example_backend: builtin
+github_user: ghutchis
+include_charges: false
+include_setup: true
+include_tests: true
+include_user_options: false
+license: BSD-3-Clause
+model_description: OpenFF Sage 2.3.0 small-molecule force field
+model_identifier: Sage
+model_name: Sage
+platforms:
+- osx-arm64
+- linux-64
+- win-64
+plugin_name: avogadro-openff
+pypi_dependencies: ''
+python_requires: '3.12'
+support_batch: false
+support_elements: 1, 3, 6-9, 11, 15-17, 19, 35, 37, 53-55
+support_hessians: false
+support_ions: true
+support_radicals: false
+track_dependencies: avogadro, openff-forcefields
